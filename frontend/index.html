@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RoadSafety AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP NAVBAR -->
+<div class="navbar">
+    <div class="logo">🚗 RoadSafety AI</div>
+    <div class="menu">
+        Dashboard | Reports | Cameras | Alerts | Settings
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>Filters</h3>
+
+        <label>Time</label>
+        <select><option>Today</option></select>
+
+        <label>Location</label>
+        <select><option>City</option></select>
+
+        <label>Driver</label>
+        <select><option>Driver A</option></select>
+
+        <p class="status">🟢 System Active</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- TOP CARDS -->
+        <div class="cards">
+            <div class="card">Drivers<br><h2>2</h2></div>
+            <div class="card">Incidents<br><h2>7</h2></div>
+            <div class="card">Alerts<br><h2>3</h2></div>
+            <div class="card">Risk<br><h2>Moderate</h2></div>
+        </div>
+
+        <!-- VIDEO + ALERTS -->
+        <div class="content">
+
+            <!-- VIDEO -->
+            <div class="video-box">
+                <h3>Driver Monitoring</h3>
+                <iframe src="http://localhost:5001/video"></iframe>
+            </div>
+
+            <!-- ALERT PANEL -->
+            <div class="alerts">
+                <h3>⚠ Alerts</h3>
+                <div class="alert red">Phone Usage Detected</div>
+                <div class="alert green">Safe Driving</div>
+                <div class="alert red">Looking Away</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
